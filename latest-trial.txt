@@ -1,0 +1,5 @@
+version=1.5.1
+file=PortHop-Trial-1.5.1.bin
+sha256=33cdd1c0e056f4b1c11a9aaec8df92f971ca56f98b62d34c4b3cf290d1fe5f40
+notes=PortHop can now update itself. New versions will show up here.
+sig=AA1ICZFPRho5Z3bXtKPyV50C5vYnGcvKNKJ2raRXXi9MunCIbVCE721+LGt/kiFnerGQ3FpGzCV+sINGykWUgSe+Ni3525zhySZBOz+1VyA3dOd7M6lApHahwt3xyCuADO9diYqiiYx0NsTl+J/9bGuDiNPOpS0VyPZz7pYBjq9XL7DDP2vSdFmJ6Y7Mxd6/Se7barbjx8ydurSHiO92IuOPPkUEFTGqMZXSslWbKNYd3Mx788KY4f2zbcpTDXyI6OkKlHZ7ZWPZKmQ1jB6BKj9YFFJZaAZxsh81hfz0T1g8BxMfvmm7ydRG/ZzQNekjTvqAfVTrmNTYYmip+1rnbA==
