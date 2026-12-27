@@ -1,5 +1,5 @@
-version=1.5.1
-file=PortHop-1.5.1.bin
-sha256=a957b8a6e356fe8a95c1730cb295449db03046e509840339fa068f9e0b3d5510
-notes=PortHop can now update itself. New versions will show up here.
-sig=LFzHuoNctJ+ov4tpWK0WaWwXu3QKMbXl1wqbTovBj5lJPTNEdbzt5YOBG96dZbNSzGIi/EsBJNexGJ9Lh6D0Is8l0Oufp7+Y1VbT5cTijJbjYmlP5CFTsUCUxitssXLbseKJ6+uENOJONBIfrMkEsuPTaQU7fNzp5XRhuLDhgDh0MBro6DB9HyMoKKx7cYTZqo2DvERk8E71L22tfSWFB3hByf2nBa2tRxcxSjn1c5P8ke6dUwGIaUII5XY64bdTTYKDC1DNmwVjd5lr7uOOiSIN5jru+XPl1vZjbMTCXeHUZHZePOS8YxgtLCJPZTaOzo2KP7WioDl4yEVv+F/4fw==
+version=1.6.0
+file=PortHop-1.6.0.bin
+sha256=945c736ffe2479214ad2f5d2706ef24da52d68fda6021a7d32a32b5e30352d33
+notes=Phone remote: scan a code and switch your monitor from your phone|Brightness and volume from your phone while your PC is showing|PortHop can start with Windows. It asks once, and it's in Settings|Settings now fits on short screens
+sig=r8wcoEHbrmtFEJIDHHAl33x7WW22iBV34t1yFHfrmCFg+CeCvYxyvUmbQfebptIpSWdsOFh7rvS4UXxNY6SUZ8E2YuJsS2GlBUePtK61jd8BGTGFfWIqpzG9mT3VHuSsQB5s5qOjP4pfRrSDh8a5d9NPxVX+Oy72vyVYGgqgxVsLKAzgozEiZtZspEDKm4MJ1ojvhBn7/qFcccx40k+gHUC8vowMqQ+iDBJb3ZMZUirOXoh247Uex8QVXOqfEhXOKb2AEWYBs0RA/gdmrPeCmMIwZgdHFUP4MjSbtcWPBxnHbwbYjOGpmVEslFYFoImG1UNJMsq/wfYs0cHjRzzswg==
