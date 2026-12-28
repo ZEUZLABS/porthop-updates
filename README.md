@@ -8,6 +8,6 @@ New in 1.8: it checks your monitor and tells you if it will work, and you can ch
 - Free 7-day trial or the full version: https://payhip.com/PortHop
 - [How to switch between PC and PS5 on one monitor](https://porthop.app/pc-and-ps5-one-monitor.html)
 - [How to switch monitor input with a keyboard shortcut](https://porthop.app/switch-monitor-input-keyboard-shortcut.html)
-- Need help? porthopsupport@gmail.com
+- Need help? help@porthop.app
 
 The other files here let PortHop update itself. They aren't meant to be downloaded by hand.
