@@ -1,5 +1,5 @@
-version=1.6.0
-file=PortHop-Trial-1.6.0.bin
-sha256=e926f75b9f3d3b7ed519eb1c74a743043d46e4ec8a25b1fb3bb632e52ea000ba
-notes=Phone remote: scan a code and switch your monitor from your phone|Brightness and volume from your phone while your PC is showing|PortHop can start with Windows. It asks once, and it's in Settings|Settings now fits on short screens
-sig=NMRIUmaMbbEaqVo9Zc2BDCrhBAE9Luv+fF7fbfNtgd5N5+hn6TaDAqdZmGUhqprpWrgRNAVxxosBLK2VqhPUzuwsooMGr1BMU+PVMsyZUmKw0pTz40r5/tTzl1XFCjyDk98//r9slD2MOW1XgLIz3KKfNnY4MpZKa5zuvreDxLDxgMu+aNy79uUP/X0NmNdh6f9bSXJHUOPcv7TEhCGA4YQpykVRMJEwiFHlglLwfYC/E1iWra+FYN+hx72efs3CFjoPneBTmsn+NMusTThe4HabuqdRk2KDob6yKhtXIELQELkIyK6N6Wi79hXLgB/ovBaocf7St12jMMiMGCAK4g==
+version=1.8.1
+file=PortHop-Trial-1.8.1.bin
+sha256=10c99b44932837c43267269850beacd41feb107939f705f156f638d6fee11556
+notes=Check my monitor: a plain yes or no, with a 10-second test switch|Customize: your own colors, backgrounds, sizes and a small layout|Drag your devices into any order|The phone remote matches your colors|Clicking the PC while it's already showing no longer makes the screens flicker
+sig=iJv6GnLxec2pmzKfMm3JExP5Tfr1tmMS1TiaIFSL01rkROJIrZ5u0UVNH/T3Pbd1XK/pFW25LGBsG5uMxL33hOiHd5y0K0xQExnBxbttd86H5rP5Z4hCCDdS3N3VIZmEfCJZ2s8FKyOM/RDJfEyCsf4PnZvIqihnif4MJEsXYkEfY9KkOKQ2rTr/z4euv9zCahCfIFDecbQNm/Qo0kgAbFaXbvR7Vi5M0rcRPIlD3g/knsZGxh1szn9GV8tgbQ4Y0KaJCm+WG5JdnTEDWyeZO+FUdFHl1Tb0V+poukgCoeSzMJmBVew4aSSsH1Qf1gm/BAuxOd4FhQVmCfSq5TFwlQ==
