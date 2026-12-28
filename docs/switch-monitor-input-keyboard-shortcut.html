@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Switch monitor input with a keyboard shortcut in Windows</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Windows has no shortcut for changing your monitor's input, but your monitor probably allows it. How to set one up for HDMI, DisplayPort and USB-C.">
+<link rel="canonical" href="https://zeuzlabs.github.io/porthop-updates/switch-monitor-input-keyboard-shortcut.html">
+<meta property="og:title" content="How to switch monitor input with a keyboard shortcut">
+<meta property="og:description" content="Windows has no shortcut for changing your monitor's input, but your monitor probably allows it. How to set one up for HDMI, DisplayPort and USB-C.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zeuzlabs.github.io/porthop-updates/switch-monitor-input-keyboard-shortcut.html">
+<meta property="og:image" content="https://zeuzlabs.github.io/porthop-updates/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23274754'/%3E%3Crect x='11' y='11' width='42' height='27' rx='4.5' fill='%23f1f6f6'/%3E%3Crect x='15.5' y='15.5' width='33' height='18' rx='1.5' fill='%231b2b34'/%3E%3Cpath d='M32 38v3c0 7-13 3-13 12' fill='none' stroke='%23f2be54' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M24.500 34.500h15v4l-2.500 3.500h-10l-2.500-3.500z' fill='%23f2be54'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header><div class="in"><a href="./">PortHop</a><h1>How to switch monitor input with a keyboard shortcut</h1><p>Windows 10 and 11 can't do this on their own. Your monitor probably can, once you turn on one setting.</p></div></header>
+<main class="in">
+<h2>Why Windows + P doesn't do it</h2>
+<p>Windows + P picks which screens your PC sends its picture to. It doesn't tell the monitor to change from DisplayPort to HDMI. For that, your PC has to talk to the monitor itself.</p>
+<h2>Turn on DDC/CI</h2>
+<p>DDC/CI lets a PC change a monitor's settings through the video cable. Open the monitor's own menu and look under System, Setup or Other. If it's off, turn it on.</p>
+<h2>Pick an app</h2>
+<ul>
+<li><strong>Your monitor maker's app.</strong> Dell, for example, has Dell Display Manager. These are free, but usually only work with that brand.</li>
+<li><strong>ControlMyMonitor.</strong> Free and works with many brands. You look up your input's number and make a Windows shortcut for it yourself.</li>
+<li><strong>PortHop.</strong> The one we make. You name what's plugged into each port and every input gets its own shortcut key. It also checks that the monitor really switched. It costs $19.99 after a 7-day free trial.</li>
+</ul>
+<h2>Setting it up in PortHop</h2>
+<ol>
+<li>Open PortHop. Each monitor it can control gets its own tab.</li>
+<li>Name the device on each port, such as Gaming PC, PS5 or Work laptop.</li>
+<li>Choose a shortcut key for each one, such as Ctrl + Alt + 1.</li>
+<li>Press it. The keys work from inside other apps too.</li>
+</ol>
+<h2>The shortcut does nothing</h2>
+<ul>
+<li>Check that DDC/CI is still on. Resetting the monitor can turn it off.</li>
+<li>Plug the monitor straight into the PC. Some docks and adapters block DDC/CI.</li>
+<li>Make sure the other device is on and sending a picture.</li>
+<li>Built-in laptop screens and most TVs can't be switched this way.</li>
+</ul>
+<h2>Can I switch from my work laptop?</h2>
+<p>Only if the laptop also has an app that can do it, and many work laptops don't allow that. With PortHop on your own PC you can use your phone instead, as long as the PC is on and awake.</p>
+<section class="try"><h2>See if your monitor plays along</h2><p>PortHop is a Windows app we make. The trial has everything in it for 7 days, and you don't need a card. After that it's $19.99 once.</p><a class="btn" href="https://payhip.com/b/qm3Rz">Try it free for 7 days</a> <a class="alt" href="./">See how PortHop works</a></section>
+</main>
+<footer><div class="in"><a href="pc-and-ps5-one-monitor.html">Share one monitor with a PS5</a> <a href="./">PortHop home</a></div></footer>
+</body>
+</html>
