@@ -1,5 +1,5 @@
-version=1.8.1
-file=PortHop-1.8.1.bin
-sha256=bda46b3346f88f78bc5487fae42923f0a0d820125742435f9ec57540f1a3b05e
-notes=Check my monitor: a plain yes or no, with a 10-second test switch|Customize: your own colors, backgrounds, sizes and a small layout|Drag your devices into any order|The phone remote matches your colors|Clicking the PC while it's already showing no longer makes the screens flicker
-sig=pf+/rGdIDHnUxGyl5mAEwTkdldnMk+015h8eGATK29C5yVsLo+fASHMQhb+Y85kExlEatVlmf1TFcZZEO08zeyJATHW8KyYRiSGkoenUpVURcdfB52LXrx50Ga74tJVRCTSdD675kCBExiA/zThkWJsemhBirqvmgLTIjnpg+7BWiMmK8HX8wL+kji/DO8b3DTtge4eZBzUdbY5NLYkWJQLD6OpI7ww7ulBQ3ray3bLUPtkoC0bcTFeGHSm2EBkWl8JVbD3rUEq9jMkFjYLa9XgdtGxEk5gM6Oz4GdCQ0392siHxkvdXBQptLFfv4VGO2XqUHM4x0t8bEnom8c5sCA==
+version=1.8.3
+file=PortHop-1.8.3.bin
+sha256=9ad76b28744a4b7d08261a5bfccf762244ce640bafcd5b7a1ef989b16129ddcd
+notes=Switching back to your PC finishes as soon as the monitor is ready|The preview does less work when nothing on your screen has changed|A clear note when a monitor's brightness can't be changed from the PC|Start with Windows always opens your newest copy|New support email: help@porthop.app
+sig=ztQuNMWwXxlW2v2Fqgrg7C0mKXNIbi8lZOONkzFaFQ9FeVxWMKJo6nagXLNEGH5O7i57ylwrvIgNhKUFKjGC8h9JNsSqupeyBNBXNiQjVFcqf17F89cEOelxo2cwzWNPpsf9tFi3WLFoVq7VsSs3dWFDZxJKdH7zGiDgsAcS83UO581V/At6zbK48S/a+LVEJCltW2fcuGjyDHuF8BdivgBuRqw+2eKpdI3HT9vxVYEAjlaZs3tT9t45EoGRSsX5gYCvsZeTn9gFpEKxyOkKfMvfNTya9qJ0jEqZSMxdcERLWeX7zbKLltMYD3vtjqkXLsZGiWK6mEZvi1T/4s/cCQ==
