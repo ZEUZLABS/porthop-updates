@@ -1,5 +1,5 @@
-version=1.8.3
-file=PortHop-Trial-1.8.3.bin
-sha256=64085256d8111fc6a851b59bec2e1ede0ad546daf99853a397b2d18d3198e669
-notes=Switching back to your PC finishes as soon as the monitor is ready|The preview does less work when nothing on your screen has changed|A clear note when a monitor's brightness can't be changed from the PC|Start with Windows always opens your newest copy|New support email: help@porthop.app
-sig=vuxF4LdT/HMrr4MbY2+yJobC/5gDRTMUdBldWFB0e8x2O/BDro5282E24Chjel9bnPeODBpZEOXEpEG0pREMwNcpUytRhEi1zZ3Lf8+AasmW3vHY7waFvrwjOPy8pVPv3Ykz41JHaC7idIRBpCQI7T2ckuXHmcYyxPCgtXzbA8EexcvkX7zY30fFVBYHfFd3LSrIKeOuo5pj8S9jB7Qy6GFq7o5+R2W+8xV4ARilnBzSxBKEn6iIgryxRvcQ+CtbTmitoB3nMxW0ca8gMu+IesXOrijVl9sbgeGpnGOwjnNOD8VQ2VTqxrJRtjIzfKhKOEeOtbN4kZAx7TXawsyKNQ==
+version=1.8.4
+file=PortHop-Trial-1.8.4.bin
+sha256=264331979439dc005004cc7da8750b312c016492ad1abf2dc7d56f39c815b231
+notes=Coming back to your PC is more reliable on monitors with two DisplayPort inputs|When a switch doesn't work, PortHop tells you what to try next|Settings shows how long your last switches took
+sig=ZYrJTCU3Of3uvKiQvw849KplSwxWcXgUaCMvaz4RdM1pKHC4bdzdm9kIsyKF9Vh/dI69J2vfxAno4wV4guKh3IlTyaFEXsqjn4Gx1gnKAGHMRkNeI5AjGDK7YdEKWzRDuyBAiULr/dD0w/fGnSnZGDUSx80kCX3rUurWpLZThkhoBJXOsH7khgoV2r5nvkcit7VC1j1YD72jUCz1YTUbZiLntA2om4qPHKycK9asVQU5o4byEnaYMnnHI4OfmdLHH4YoHW3ir/b0wTVCYEl5o+1p63HnOaotxoNY9Xs4rDArJOObzqWnW2+EuGOfl1u6qgO2ctGH5jsNd6XLBEUANw==
