@@ -1,5 +1,5 @@
-version=1.8.4
-file=PortHop-Trial-1.8.4.bin
-sha256=264331979439dc005004cc7da8750b312c016492ad1abf2dc7d56f39c815b231
-notes=Coming back to your PC is more reliable on monitors with two DisplayPort inputs|When a switch doesn't work, PortHop tells you what to try next|Settings shows how long your last switches took
-sig=ZYrJTCU3Of3uvKiQvw849KplSwxWcXgUaCMvaz4RdM1pKHC4bdzdm9kIsyKF9Vh/dI69J2vfxAno4wV4guKh3IlTyaFEXsqjn4Gx1gnKAGHMRkNeI5AjGDK7YdEKWzRDuyBAiULr/dD0w/fGnSnZGDUSx80kCX3rUurWpLZThkhoBJXOsH7khgoV2r5nvkcit7VC1j1YD72jUCz1YTUbZiLntA2om4qPHKycK9asVQU5o4byEnaYMnnHI4OfmdLHH4YoHW3ir/b0wTVCYEl5o+1p63HnOaotxoNY9Xs4rDArJOObzqWnW2+EuGOfl1u6qgO2ctGH5jsNd6XLBEUANw==
+version=1.8.5
+file=PortHop-Trial-1.8.5.bin
+sha256=1c1baeee37bb89411d2798e2d17a6b684e1938757d0700d2bc6a13422ff8dce6
+notes=If a monitor goes quiet after sleep, PortHop keeps looking for it by itself|Monitors can switch together when their devices have the same name|You can type an input code for monitors that list the wrong inputs|Check my monitor now says to test LG monitors first
+sig=D2+Lo/elg/xbo3Ok/RYHNtNNaL881MRwV49oht/yjW1JThw5WNirQCKm54vpmN8zOHTTttrNfXYj/D+FHATshaPcAetjmd3ruXHcc99JFHcct90VTUD12cJWsLGH5lh89dJ7aWChBKOqzC9w1sBo6E/6EEoldCeuQmIFdkOThHl1xS8Jc3w0HL+uTZRFsAyd8L4NqvCuUyPe3+xvftij56i56X6XBvQ/LYve5Kki6oIgm3RPxOPVWwRlxEeeUNp+webuXb6WYU3mi/gcH4RDiX5GZq5MrbgzT8kyk/jq6q8H/UAmR29ujJduisvg8UKHYxejiw8i46uzD8EwWK89qA==
