@@ -217,7 +217,7 @@ addEventListener('click',e=>{if(ui(e)||Math.hypot(e.clientX-dx,e.clientY-dy)>8)r
 const at=s=>{const i=Math.min(3,Math.floor(s)),k=s-i;return[0,1,2,3].map(j=>mix(key[i][j],key[i+1][j],k)).concat(mix(side[i]*shift[i],side[i+1]*shift[i+1],k))};
 S=where();
 function frame(ms){requestAnimationFrame(frame);const dt=Math.min(.05,(ms-last)/1000||.016);last=ms;if(document.hidden||$('more').getBoundingClientRect().top<-40)return;
- if(ms>3000){slow=mix(slow,dt,.03);if(slow>.03&&ratio>.8){ratio=Math.max(.8,ratio*.8);slow=.016;size()}}
+ if(ms>3000){slow=mix(slow,dt,.03);if(slow>.042&&ratio>.8){ratio=Math.max(.8,ratio*.8);slow=.016;size()}}
  time+=dt;const t=time,goal=where();S=calm?goal:mix(S,goal,1-Math.exp(-dt*6));sx=mix(sx,mx,1-Math.exp(-dt*4));sy=mix(sy,my,1-Math.exp(-dt*4));if(!dv)drag*=Math.exp(-dt*2.2);if(held)want=cl(want+held*dt*2.4,-.9,.9);steer=mix(steer,want,1-Math.exp(-dt*7));
  /* hop */
  let into=0,inside=false;if(hop){hop.t+=dt/hop.len||0;if(!hop.len)hop.len=1.9;const u=hop.t;if(u<.32)into=Math.pow(u/.32,2.2);else if(u<.72){inside=true;into=1;if(world!==hop.to){world=hop.to;paint()}}else into=Math.pow(1-(u-.72)/.28,3);if(u>=.9)root.classList.remove('hop');if(u>=1){hop=null;into=0}}
